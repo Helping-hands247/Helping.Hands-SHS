@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Helping Hands — a student-led club building community through kindness, service, and mental health awareness.">
+  <title>Helping Hands | SHS</title>
+  <style>
+    :root{--navy:#12243a;--navy2:#1b3552;--blue:#315d85;--ink:#182638;--muted:#667487;--paper:#f5f7fa;--line:#dce3eb;--white:#fff}
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{margin:0;font-family:Arial,Helvetica,sans-serif;color:var(--ink);background:var(--paper);line-height:1.6}
+    a{color:inherit}
+    .wrap{width:min(1100px,92%);margin:auto}
+    header{background:var(--navy);color:white;position:sticky;top:0;z-index:10;box-shadow:0 3px 14px #10243a22}
+    .nav-wrap{min-height:72px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+    .brand{text-decoration:none;font-weight:800;letter-spacing:1.5px;font-size:1.05rem}
+    nav{display:flex;gap:22px;flex-wrap:wrap}
+    nav a{text-decoration:none;color:#e8eef5;font-size:.92rem}
+    nav a:hover{text-decoration:underline}
+    .hero{background:linear-gradient(120deg,#12243a,#294d70);color:white;padding:88px 0 82px}
+    .eyebrow{text-transform:uppercase;letter-spacing:2px;font-size:.78rem;color:#c4d5e6;font-weight:700}
+    h1{font-size:clamp(2.6rem,7vw,5rem);line-height:1.04;margin:14px 0 18px;max-width:760px}
+    .hero p{font-size:1.15rem;max-width:650px;color:#e0e9f2}
+    .button{display:inline-block;margin-top:18px;padding:12px 20px;border-radius:7px;background:white;color:var(--navy);text-decoration:none;font-weight:700}
+    section{padding:66px 0}
+    h2{font-size:2rem;line-height:1.2;color:var(--navy);margin:0 0 14px}
+    .intro{color:var(--muted);max-width:720px;margin:0 0 28px}
+    .grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+    .card{background:white;border:1px solid var(--line);border-radius:13px;padding:24px;box-shadow:0 8px 24px #172b4308}
+    .card h3{margin:0 0 8px;color:var(--navy)}
+    .card p{margin:0;color:var(--muted)}
+    .soft{background:#edf2f7}
+    .leaders .card{border-top:4px solid var(--blue)}
+    .role{font-size:.85rem;font-weight:700;color:var(--blue);margin-bottom:8px}
+    .meeting{display:grid;grid-template-columns:1fr 1fr;gap:20px;align-items:stretch}
+    .meeting .card strong{color:var(--navy)}
+    .signup{display:grid;grid-template-columns:1.2fr .8fr;gap:22px;align-items:center}
+    .form-note{background:#f1f5f9;border-left:4px solid var(--blue);padding:14px 16px;border-radius:6px;color:#42536a}
+    .qr-card{text-align:center}
+    .qr-card img{width:180px;max-width:100%;height:auto;display:block;margin:12px auto}
+    .qr-caption{font-size:.9rem;color:var(--muted)}
+    footer{background:var(--navy);color:#dce6ef;padding:30px 0;text-align:center}
+    footer p{margin:4px}
+    @media(max-width:760px){.nav-wrap{align-items:flex-start;flex-direction:column;padding:16px 0}nav{gap:13px}.hero{padding:65px 0}.grid{grid-template-columns:1fr}.meeting,.signup{grid-template-columns:1fr}section{padding:48px 0}}
+  </style>
+</head>
+<body>
+<header>
+  <div class="wrap nav-wrap">
+    <a class="brand" href="#home">HELPING HANDS</a>
+    <nav aria-label="Main navigation">
+      <a href="#about">About</a>
+      <a href="#impact">What We Do</a>
+      <a href="#leaders">Our Leaders</a>
+      <a href="#meetings">Meetings</a>
+      <a href="#join">Join</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="hero" id="home">
+    <div class="wrap">
+      <div class="eyebrow">Sehome High School • Founded 2026</div>
+      <h1>Small acts.<br>Meaningful change.</h1>
+      <p>Helping Hands is a student-led club bringing people together through community service, kindness, connection, and mental health awareness.</p>
+      <a class="button" href="#join">Get involved</a>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="wrap">
+      <h2>About Helping Hands</h2>
+      <p class="intro">We believe that small actions can make a meaningful difference. Helping Hands creates opportunities for students to support their school and wider community while building a welcoming place to connect.</p>
+      <div class="grid">
+        <article class="card"><h3>Our Mission</h3><p>Encourage kindness, service, and a stronger sense of community through student-led action.</p></article>
+        <article class="card"><h3>Our Community</h3><p>Make space for students to meet, collaborate, and find ways to make a positive impact.</p></article>
+        <article class="card"><h3>Our Values</h3><p>Compassion, inclusion, respect, responsibility, and helping others feel supported.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="soft" id="impact">
+    <div class="wrap">
+      <h2>What We Do</h2>
+      <p class="intro">Helping Hands focuses on practical ways students can make a difference.</p>
+      <div class="grid">
+        <article class="card"><h3>Community Service</h3><p>Plan volunteer opportunities, service projects, and ways to give back locally.</p></article>
+        <article class="card"><h3>Mental Health Awareness</h3><p>Help reduce stigma, share awareness resources, and encourage a supportive school environment.</p></article>
+        <article class="card"><h3>Connection & Kindness</h3><p>Build belonging through thoughtful activities, positive messages, and peer connection.</p></article>
+      </div>
+      <p class="form-note" style="margin-top:20px">Helping Hands is a student club, not a counseling service. Students who need personal support should reach out to a trusted adult, school counselor, or qualified professional. If someone is in immediate danger, contact emergency services.</p>
+    </div>
+  </section>
+
+  <section class="leaders" id="leaders">
+    <div class="wrap">
+      <h2>Our Leaders</h2>
+      <p class="intro">Meet the students who founded and lead Helping Hands.</p>
+      <div class="grid">
+        <article class="card"><div class="role">Co-President & Founder</div><h3>Kera Lam</h3></article>
+        <article class="card"><div class="role">Co-President & Founder</div><h3>Kaden Lam</h3></article>
+        <article class="card"><div class="role">Vice President & Founder</div><h3>Brooklyn Piper</h3></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="soft" id="meetings">
+    <div class="wrap">
+      <h2>Meeting Information</h2>
+      <p class="intro">Everyone is welcome to come learn more and get involved.</p>
+      <div class="meeting">
+        <article class="card"><h3>When</h3><p><strong>Tuesdays</strong><br>3:30–4:30 PM</p></article>
+        <article class="card"><h3>Where</h3><p><strong>Room 247</strong><br>Sehome High School</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section id="join">
+    <div class="wrap">
+      <h2>Join Helping Hands</h2>
+      <p class="intro">Want to be part of something positive? Scan the QR code to visit our website and find the sign-up information.</p>
+      <div class="signup">
+        <article class="card">
+          <h3>Get involved</h3>
+          <p>Come to a Tuesday meeting in Room 247 or ask a club leader how to participate. Announcements and upcoming events can be shared here as the club plans them.</p>
+          <p class="form-note" style="margin-top:16px">The online sign-up form has not been connected yet. Add your Google Form link when it is ready.</p>
+        </article>
+        <article class="card qr-card">
+          <h3>Scan to visit Helping Hands</h3>
+          <img src="helping-hands-qr.png" alt="QR code linking to the Helping Hands website">
+          <div class="qr-caption">helping-hands247.github.io/Helping.Hands-SHS/</div>
+        </article>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p><strong>HELPING HANDS • SEHOME HIGH SCHOOL</strong></p>
+    <p>Founded 2026 • Small acts. Meaningful change.</p>
+  </div>
+</footer>
+</body>
+</html>
