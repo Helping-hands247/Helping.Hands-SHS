@@ -100,15 +100,34 @@ footer{background:#12243a;color:white;padding:34px 0}.foot{display:flex;justify-
    <div><div class="kicker">Be part of it</div><div class="section-head"><h2>Good things happen when we help together.</h2><p>Interested in volunteering, supporting mental health awareness, or meeting people who care about their community? We'd love to have you involved.</p></div>
     <div class="qr-card"><div class="qr-placeholder">QR CODE<br>ADD AFTER<br>PUBLISHING</div><div><h3>Share Helping Hands</h3><p>Once the site is published, create a QR code using its public web address and place the image here so students can scan to visit.</p></div></div>
    </div>
-   <div class="formbox"><h3 style="margin:0;color:var(--navy)">Join the club</h3><p class="small">This sample form is a layout preview. Connect a Google Form before publishing to collect sign-ups securely.</p>
-    <form onsubmit="event.preventDefault();alert('This is a preview form. Please connect a Google Form to receive sign-ups.');">
-     <label for="fullname">Full name</label><input id="fullname" name="fullname" placeholder="Your name" required>
-     <label for="email">School email</label><input id="email" name="email" type="email" placeholder="you@school.edu" required>
-     <label for="grade">Grade</label><select id="grade" name="grade"><option value="">Select your grade</option><option>9</option><option>10</option><option>11</option><option>12</option><option>Other</option></select>
-     <label for="interest">What interests you about Helping Hands?</label><textarea id="interest" name="interest" rows="3" placeholder="Tell us a little about what you'd like to get involved in."></textarea>
-     <button class="btn" type="submit">Submit interest</button>
-    </form>
-   </div>
+<div class="formbox">
+  <h3 style="margin:0;color:var(--navy)">
+    Join Helping Hands
+  </h3>
+  <p class="small">
+    Complete the membership form below to become part of our club!
+  </p>
+
+  <iframe
+    src="https://docs.google.com/forms/d/e/1FAIpQLSduq_eTGxgnELUxxjWTUXjSHgCASMYkZQg-AUZmTb-aNon9pg/viewform?embedded=true"
+    width="100%"
+    height="850"
+    frameborder="0"
+    marginheight="0"
+    marginwidth="0"
+    title="Helping Hands Membership Form">
+    Loading…
+  </iframe>
+
+  <p class="small">
+    Having trouble viewing the form?
+    <a href="https://docs.google.com/forms/d/e/1FAIpQLSduq_eTGxgnELUxxjWTUXjSHgCASMYkZQg-AUZmTb-aNon9pg/viewform"
+       target="_blank"
+       rel="noopener">
+      Open the membership form here.
+    </a>
+  </p>
+</div>
   </div>
  </section>
 </main>
